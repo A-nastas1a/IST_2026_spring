@@ -1,0 +1,1 @@
+this is a simple example of encrypted text that was decoded using classical cryptanalysis methods and brute force search this assignment demonstrates how weak classical ciphers can be easily broken with modern computing power
